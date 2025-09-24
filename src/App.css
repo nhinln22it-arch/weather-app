@@ -1,0 +1,72 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 2em;
+}
+
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    background: white;
+    padding: 2em;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.input-group {
+    margin-bottom: 1em;
+}
+
+input {
+    padding: 0.5em;
+    width: 60%;
+    margin-right: 0.5em;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 0.5em 1em;
+    border-radius: 4px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+    button:hover {
+        background-color: #0056b3;
+    }
+
+.status {
+    font-weight: bold;
+}
+
+.current {
+    margin-top: 1em;
+}
+
+    .current img {
+        width: 100px;
+    }
+
+.forecast {
+    margin-top: 1em;
+}
+
+    .forecast table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    .forecast th, .forecast td {
+        border: 1px solid #ccc;
+        padding: 0.5em;
+        text-align: center;
+    }
+
+    .forecast img {
+        width: 50px;
+    }
